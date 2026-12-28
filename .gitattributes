@@ -1,0 +1,20 @@
+*.html linguist-vendored
+*.html linguist-generated
+*.html linguist-detectable=false
+
+*.css linguist-vendored
+*.js linguist-vendored
+
+*.py linguist-detectable=false
+*.java linguist-detectable=false
+
+*.cpp linguist-language=C++
+*.cpp linguist-detectable=true
+*.cpp -linguist-generated
+*.cpp -linguist-vendored
+*.cpp -linguist-documentation
+
+*.cc linguist-language=C++
+*.h linguist-language=C++
+*.hpp linguist-language=C++
+*.cxx linguist-language=C++
